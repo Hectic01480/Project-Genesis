@@ -1,7 +1,7 @@
 # Roadmap
 - [x] Documentation initiale
 - [x] Prototype collecte, carte, construction, production
-- [ ] Tests automatisés et migration TypeScript
+- [x] Tests automatisés du moteur et migration Vite/TypeScript
 - [ ] Population et métiers
 - [ ] Recherche et prestige
 - [ ] Événements et biomes

@@ -1,0 +1,20 @@
+{
+  "name": "project-genesis",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "dev": "vite --port 8000 --strictPort",
+    "test": "node --test",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && vite build --base=./",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "7.0.2",
+    "vite": "8.4.1"
+  }
+}
