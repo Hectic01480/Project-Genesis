@@ -1,0 +1,2 @@
+# Architecture
+Prototype sans dépendances : index.html (vue), src/engine.js (simulation pure), src/main.js (DOM et persistance). Modules ES natifs, serveur HTTP local. Sauvegarde localStorage versionnée. Migrer ensuite vers React/TypeScript/Vite, Zustand et éventuellement Phaser/IndexedDB si nécessaire. Moteur indépendant du rendu, temps en secondes, données de bâtiments déclaratives. Tester coûts, placement, production et chargement.

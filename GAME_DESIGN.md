@@ -1,0 +1,2 @@
+# Genesis — design v0.0.1
+Boucle : collecter, construire, produire, rechercher, renaître. Départ : 5 habitants, 30 nourriture, 20 bois, 10 pierre. Carte 12×12, bâtiments sur herbe. Ferme produit 1 nourriture/s; scierie 1 bois/s; carrière 1 pierre/s; maison +5 capacité. Population fixe dans le prototype. Consommation 0,1 nourriture/habitant/s (prévue pour V0.1). Prestige envisagé après 100 savoir : essence permanente, +10% production par essence. Valeurs provisoires. Futur : 32×32, métiers, 8 ressources, 12 bâtiments, 15 technologies, événements et biomes.
